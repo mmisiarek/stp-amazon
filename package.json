@@ -19,7 +19,7 @@
     "express": "^4.13.3",
     "jshint": "^2.8.0",
     "lodash": "^3.10.1",
-    "mongodb": "^2.1.2"
+    "mongodb": "^7.3.0"
   },
   "devDependencies": {
     "heroin-js": "^1.4.0",
